@@ -9,16 +9,17 @@ Lately I’ve been trying out tools for independent creators. I make math lesson
 **Project updates**
 
 · [Codex Project Rescue gets a cross-platform preview](https://github.com/ZhangShixing0/codex-project-rescue/releases/tag/v0.2.0a1) <sub>Nov 10</sub><br>
-· [Find locally installed skills with Skill Center](https://github.com/ZhangShixing0/skill-center/commit/31a4b9432be49afe39e95e4bc046290a45b1372b) <sub>Oct 27</sub><br>
-· [Preview a Mandarin voiceover before generating the full track](https://github.com/ZhangShixing0/generate-zhang-voiceover/commit/19d6bfd49cc7bf195e84ac2ce5086ca844ddc123) <sub>Oct 21</sub><br>
-· [A demo of two assistants working together in Feishu](https://github.com/ZhangShixing0/feishu-legal-ai-workgroup/commit/48d0e644a38f78be2a0b3df5cbddfaa346b4c4da) <sub>Oct 19</sub><br>
-· [Dusk Harbor, an editable Blender scene](https://github.com/ZhangShixing0/blender-exploration/commit/f0fab0e696619af2512f1845d5efd7f03cccf34e) <sub>Oct 19</sub>
+· [See how Skill Center finds an installed skill](https://github.com/ZhangShixing0/skill-center/blob/main/README.en.md#see-it-first) <sub>Oct 27</sub><br>
+· [How I preview a Mandarin voiceover before generating the full track (Chinese guide)](https://github.com/ZhangShixing0/generate-zhang-voiceover#快速开始) <sub>Oct 21</sub><br>
+· [Watch two Feishu assistants hand off a case (2 min 49 sec)](https://github.com/ZhangShixing0/feishu-legal-ai-workgroup/blob/main/README.en.md#introduction-video) <sub>Oct 19</sub><br>
+· [Preview Twilight Harbor, an editable Blender scene](https://github.com/ZhangShixing0/blender-exploration/blob/main/README.en.md) <sub>Oct 19</sub>
 
 </td>
 <td valign="top" width="50%">
 
 **Notes & experiments**
 
+· [My Codex skill manager has zero stars. How did 23 projects from the same month do?](https://github.com/ZhangShixing0/ZhangShixing0/blob/main/notes/skill-manager-benchmark.md) <sub>Nov 30</sub><br>
 · [Can Skill Center find the right tool if I rephrase the task?](https://github.com/ZhangShixing0/ZhangShixing0/blob/main/notes/skill-match.md) <sub>Nov 24</sub><br>
 · [Two sources give different account numbers. Which one survives the handoff?](https://github.com/ZhangShixing0/ZhangShixing0/blob/main/notes/handoff.md) <sub>Nov 24</sub><br>
 · [Where would you put a half-second pause? Listen to both takes.](https://github.com/ZhangShixing0/ZhangShixing0/blob/main/notes/voiceover.md) <sub>Nov 23</sub><br>
