@@ -1,14 +1,14 @@
 # Hi, I’m ZhangShixing0 👋
 
-I’m a grad student studying AI. I build tools for my own work and publish the experiments that changed how I use them. Lately I’ve been trying to make math lessons easier to turn into posts and short videos.
+I’m an AI grad student building a free multi-keyword search tool for Xiaohongshu. I use it to research ideas for math lessons and short videos. Live search runs on a configured Windows device with the necessary platform permissions. You can explore a results CSV for free in your browser.
 
 ### On my desk · Finding ideas for the next lesson
 
-When the same Xiaohongshu post turns up under three searches, I want to count it once and still see how I found it. I built [Xiaohongshu Radar](https://github.com/ZhangShixing0/xhs-radar) for that part of my workflow.
+When the same post turns up under three searches, I want to count it once and keep all three ranks. Five exam-prep queries gave me 100 hits but only 77 distinct posts. I compared search fees, exports and which original ranks I could recover. [Read the five-query comparison (in Chinese)](https://github.com/ZhangShixing0/xhs-radar/blob/main/docs/five-keyword-comparison.md) · [Explore Xiaohongshu Radar](https://github.com/ZhangShixing0/xhs-radar)
 
 **[Try the interactive demo · 12 search hits, 6 distinct posts](https://zhangshixing0.github.io/xhs-radar/)**
 
-Switch between hits and posts, then open `N01` to see which three searches found it. The demo uses synthetic data and runs in your browser. [Browse the six-row CSV](https://github.com/ZhangShixing0/xhs-radar/blob/main/examples/sample-output/samples.csv) · [Inspect the 12 original hits](https://raw.githubusercontent.com/ZhangShixing0/xhs-radar/main/examples/sample-output/observations.jsonl)
+The demo starts with synthetic data. Open `N01` to see which three searches found it. To check the real five-query comparison, download the anonymized CSV, choose **Open your CSV** and expand `P008` to see all four ranks. [Download the five-query CSV](https://raw.githubusercontent.com/ZhangShixing0/xhs-radar/main/examples/benchmark-five-keywords/ranks.csv) · [Six-row demo CSV](https://github.com/ZhangShixing0/xhs-radar/blob/main/examples/sample-output/samples.csv) · [Original demo hits](https://raw.githubusercontent.com/ZhangShixing0/xhs-radar/main/examples/sample-output/observations.jsonl)
 
 ### More from my workbench
 
