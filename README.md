@@ -8,7 +8,7 @@ When the same post turns up under three searches, I want to count it once and ke
 
 **[Try the interactive demo · 12 search hits, 6 distinct posts](https://zhangshixing0.github.io/xhs-radar/)**
 
-The demo starts with synthetic data. Open `N01` to see which three searches found it. To check the real five-query comparison, download the anonymized CSV, choose **Open your CSV** and expand `P008` to see all four ranks. [Download the five-query CSV](https://raw.githubusercontent.com/ZhangShixing0/xhs-radar/main/examples/benchmark-five-keywords/ranks.csv) · [Six-row demo CSV](https://github.com/ZhangShixing0/xhs-radar/blob/main/examples/sample-output/samples.csv) · [Original demo hits](https://raw.githubusercontent.com/ZhangShixing0/xhs-radar/main/examples/sample-output/observations.jsonl)
+The demo starts with synthetic data. Open `N01` to see which three searches found it. To check the real five-query comparison, download the anonymized CSV, choose **Open your CSV** and expand `P008` to see all four ranks. [Download the five-query CSV](https://zhangshixing0.github.io/xhs-radar/examples/benchmark-five-keywords/ranks.csv) · [Six-row demo CSV](https://github.com/ZhangShixing0/xhs-radar/blob/main/examples/sample-output/samples.csv) · [Original demo hits](https://raw.githubusercontent.com/ZhangShixing0/xhs-radar/main/examples/sample-output/observations.jsonl)
 
 ### More from my workbench
 
