@@ -1,6 +1,8 @@
 # Hi, I’m ZhangShixing0 👋
 
-I’m an AI grad student building a free multi-keyword search tool for Xiaohongshu. I use it to research ideas for math lessons and short videos. Live search runs on a configured Windows device with the necessary platform permissions. You can explore a results CSV for free in your browser.
+I’m an AI grad student building XHS Radar, a free tool that automatically searches Xiaohongshu for posts. Give it a list of keywords and it searches them one at a time, pausing between searches. It automatically merges duplicate posts and keeps each post’s original rank for every keyword that found it.
+
+I use it to find ideas for math lessons and short videos. Live search runs on a configured Windows device with the necessary platform permissions. In your browser, you can explore my five-keyword field test or open your own results CSV.
 
 ### On my desk · Finding ideas for the next lesson
 
