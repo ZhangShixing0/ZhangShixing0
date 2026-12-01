@@ -4,11 +4,13 @@ I’m an AI grad student building a free multi-keyword search tool for Xiaohongs
 
 ### On my desk · Finding ideas for the next lesson
 
-When the same post turns up under three searches, I want to count it once and keep all three ranks. Five exam-prep queries gave me 100 hits but only 77 distinct posts. I compared search fees, exports and which original ranks I could recover. [Read the five-query comparison (in Chinese)](https://github.com/ZhangShixing0/xhs-radar/blob/main/docs/five-keyword-comparison.md) · [Explore Xiaohongshu Radar](https://github.com/ZhangShixing0/xhs-radar)
+**[Try my five-keyword field test](https://zhangshixing0.github.io/xhs-radar/?sample=five-keywords)**
 
-**[Try the interactive demo · 12 search hits, 6 distinct posts](https://zhangshixing0.github.io/xhs-radar/)**
+I tried five ways to search for exam-prep ideas on November 10. The first 20 results for each search added up to 77 distinct posts. The link opens the anonymized results with one post, `P008`, expanded. It ranked 8th, 7th, 6th and 11th across four searches. Uncheck the third keyword and the total drops from 77 posts to 60.
 
-The demo starts with synthetic data. Open `N01` to see which three searches found it. To check the real five-query comparison, download the anonymized CSV, choose **Open your CSV** and expand `P008` to see all four ranks. [Download the five-query CSV](https://zhangshixing0.github.io/xhs-radar/examples/benchmark-five-keywords/ranks.csv) · [Six-row demo CSV](https://github.com/ZhangShixing0/xhs-radar/blob/main/examples/sample-output/samples.csv) · [Original demo hits](https://raw.githubusercontent.com/ZhangShixing0/xhs-radar/main/examples/sample-output/observations.jsonl)
+[Read the five-query comparison (in Chinese)](https://github.com/ZhangShixing0/xhs-radar/blob/main/docs/five-keyword-comparison.md) · [Download the five-query CSV](https://zhangshixing0.github.io/xhs-radar/examples/benchmark-five-keywords/ranks.csv) · [Explore Xiaohongshu Radar](https://github.com/ZhangShixing0/xhs-radar)
+
+For a smaller worked example, the [synthetic demo](https://zhangshixing0.github.io/xhs-radar/) shows how 12 hits become six posts. [Six-row demo CSV](https://github.com/ZhangShixing0/xhs-radar/blob/main/examples/sample-output/samples.csv) · [Original demo hits](https://raw.githubusercontent.com/ZhangShixing0/xhs-radar/main/examples/sample-output/observations.jsonl)
 
 ### More from my workbench
 
