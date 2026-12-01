@@ -1,32 +1,27 @@
-👋 Hi, I’m **ZhangShixing0**, a grad student studying AI. I built [Skill Center](https://github.com/ZhangShixing0/skill-center) because I kept losing track of the skills I’d installed. I’ve also tried getting [two AI assistants in a Feishu chat](https://github.com/ZhangShixing0/feishu-legal-ai-workgroup) to draft a legal document together. In [AI Study](https://github.com/ZhangShixing0/AI-study), I’m exploring how teachers can follow up when a student gets a math problem wrong.
+# Hi, I’m ZhangShixing0 👋
 
-Lately I’ve been trying out tools for independent creators. I make math lessons for China’s graduate entrance exam. The same worked example needs a new layout for a post, a spoken script for a video, and captions to go with it. I’m using my own drafts to find out which steps I can automate and what actually saves time.
+I’m a grad student studying AI. I build tools for my own work and publish the experiments that changed how I use them. Lately I’ve been trying to make math lessons easier to turn into posts and short videos.
 
-<table>
-<tr>
-<td valign="top" width="50%">
+### On my desk · Finding ideas for the next lesson
 
-**Project updates**
+When the same Xiaohongshu post turns up under three searches, I want to count it once and still see how I found it. I built [Xiaohongshu Radar](https://github.com/ZhangShixing0/xhs-radar) for that part of my workflow.
 
-· [Codex Project Rescue gets a cross-platform preview](https://github.com/ZhangShixing0/codex-project-rescue/releases/tag/v0.2.0a1) <sub>Nov 10</sub><br>
-· [See how Skill Center finds an installed skill](https://github.com/ZhangShixing0/skill-center/blob/main/README.en.md#see-it-first) <sub>Oct 27</sub><br>
-· [How I preview a Mandarin voiceover before generating the full track (Chinese guide)](https://github.com/ZhangShixing0/generate-zhang-voiceover#快速开始) <sub>Oct 21</sub><br>
-· [Watch two Feishu assistants hand off a case (2 min 49 sec)](https://github.com/ZhangShixing0/feishu-legal-ai-workgroup/blob/main/README.en.md#introduction-video) <sub>Oct 19</sub><br>
-· [Preview Twilight Harbor, an editable Blender scene](https://github.com/ZhangShixing0/blender-exploration/blob/main/README.en.md) <sub>Oct 19</sub>
+**[Try the interactive demo · 12 search hits, 6 distinct posts](https://zhangshixing0.github.io/xhs-radar/)**
 
-</td>
-<td valign="top" width="50%">
+Switch between hits and posts, then open `N01` to see which three searches found it. The demo uses synthetic data and runs in your browser. [Browse the six-row CSV](https://github.com/ZhangShixing0/xhs-radar/blob/main/examples/sample-output/samples.csv) · [Inspect the 12 original hits](https://raw.githubusercontent.com/ZhangShixing0/xhs-radar/main/examples/sample-output/observations.jsonl)
 
-**Notes & experiments**
+### More from my workbench
 
-· [My Codex skill manager has zero stars. How did 23 projects from the same month do?](https://github.com/ZhangShixing0/ZhangShixing0/blob/main/notes/skill-manager-benchmark.md) <sub>Nov 30</sub><br>
-· [Can Skill Center find the right tool if I rephrase the task?](https://github.com/ZhangShixing0/ZhangShixing0/blob/main/notes/skill-match.md) <sub>Nov 24</sub><br>
-· [Two sources give different account numbers. Which one survives the handoff?](https://github.com/ZhangShixing0/ZhangShixing0/blob/main/notes/handoff.md) <sub>Nov 24</sub><br>
-· [Where would you put a half-second pause? Listen to both takes.](https://github.com/ZhangShixing0/ZhangShixing0/blob/main/notes/voiceover.md) <sub>Nov 23</sub><br>
-· [A project vanished from the Codex sidebar. What should I check first?](https://github.com/ZhangShixing0/codex-project-rescue/blob/25a784b3e380231e346cee8959cbe8caddfcaae9/docs/recovery-model.md) <sub>Nov 10</sub>
+| If you want to… | Start here |
+| --- | --- |
+| Find a Codex skill when you remember its job but forget its name | [See the Skill Center search screen](https://raw.githubusercontent.com/ZhangShixing0/skill-center/main/docs/media/task-finder.png) · [Explore the project](https://github.com/ZhangShixing0/skill-center/blob/main/README.en.md) |
+| Hear what half a second of silence does to a math teacher’s instruction | [Listen to two takes of the same sentence](https://github.com/ZhangShixing0/ZhangShixing0/blob/main/notes/voiceover.md) |
+| See how two assistants hand off a document for human review | [Watch the Feishu demo](https://raw.githubusercontent.com/ZhangShixing0/feishu-legal-ai-workgroup/main/docs/assets/feishu-legal-intro.mp4) |
 
-</td>
-</tr>
-</table>
+### Recent field notes
 
-**What I’m trying next** · Say I change one line just before I finish editing a short video. Can I update only that line’s voiceover and captions and still have the rest of the video line up? I’m going to try it on one of my own clips.
+- **Nov 30** · [Can a description find a skill whose name I’ve forgotten?](https://github.com/ZhangShixing0/ZhangShixing0/blob/main/notes/skill-manager-benchmark.md#can-i-find-a-plugin-skill-without-knowing-its-name) Includes a runnable test and data on 23 other skill managers.
+- **Nov 24** · [Two prompts found the research skill. A third way of asking missed it.](https://github.com/ZhangShixing0/ZhangShixing0/blob/main/notes/skill-match.md)
+- **Nov 24** · [A spreadsheet and a case document disagree. Which value survives the handoff?](https://github.com/ZhangShixing0/ZhangShixing0/blob/main/notes/handoff.md)
+
+Next I want to change one line in a nearly finished video and measure how much voiceover, caption and editing work it takes to put everything back in sync.
