@@ -19,6 +19,7 @@ For a smaller worked example, the [synthetic demo](https://zhangshixing0.github.
 | If you want to… | Start here |
 | --- | --- |
 | Find a Codex skill when you remember its job but forget its name | [See the Skill Center search screen](https://raw.githubusercontent.com/ZhangShixing0/skill-center/main/docs/media/task-finder.png) · [Explore the project](https://github.com/ZhangShixing0/skill-center/blob/main/README.en.md) |
+| Publish a local project on GitHub for the first time | Use [GitHub Project Publisher](https://github.com/ZhangShixing0/publish-github-project/blob/main/README.en.md) in Codex to review which files will be public and check the README links after publishing. |
 | Hear what half a second of silence does to a math teacher’s instruction | [Listen to two takes of the same sentence](https://github.com/ZhangShixing0/ZhangShixing0/blob/main/notes/voiceover.md) |
 | See how two assistants hand off a document for human review | [Watch the Feishu demo](https://raw.githubusercontent.com/ZhangShixing0/feishu-legal-ai-workgroup/main/docs/assets/feishu-legal-intro.mp4) |
 
