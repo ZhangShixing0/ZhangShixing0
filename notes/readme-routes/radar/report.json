@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "mode": "route",
+  "source": "https://github.com/ZhangShixing0/xhs-radar",
+  "expectedUrl": "https://zhangshixing0.github.io/xhs-radar/?sample=five-keywords",
+  "entry": {
+    "cover": true
+  },
+  "expectedText": [
+    {
+      "selector": "#posts-total",
+      "expected": "77"
+    },
+    {
+      "selector": "#hits-total",
+      "expected": "100"
+    }
+  ],
+  "checkedAt": "2026-12-05T04:59:16.779Z",
+  "browser": {
+    "name": "Chromium",
+    "version": "158.0.4370.45",
+    "channel": "msedge"
+  },
+  "profiles": [
+    {
+      "name": "desktop",
+      "viewport": {
+        "width": 1440,
+        "height": 960
+      },
+      "touch": false,
+      "screenshot": "desktop-readme.png",
+      "checks": [
+        {
+          "kind": "cover",
+          "status": "passed",
+          "label": "五个关键词，一份笔记清单。免费自动搜索小红书，100 次命中去重成 77 篇笔记。点击封面试用五词实测。",
+          "href": "https://zhangshixing0.github.io/xhs-radar/?sample=five-keywords",
+          "finalUrl": "https://zhangshixing0.github.io/xhs-radar/?sample=five-keywords",
+          "httpStatus": 200,
+          "detail": "Activated the README link and observed its destination.",
+          "expectedUrl": "https://zhangshixing0.github.io/xhs-radar/?sample=five-keywords",
+          "destinationMatches": true,
+          "assertions": [
+            {
+              "selector": "#posts-total",
+              "expected": "77",
+              "actual": "77",
+              "passed": true
+            },
+            {
+              "selector": "#hits-total",
+              "expected": "100",
+              "actual": "100",
+              "passed": true
+            }
+          ],
+          "screenshot": "desktop-destination.png"
+        }
+      ],
+      "status": "passed",
+      "readmeUrl": "https://github.com/ZhangShixing0/xhs-radar"
+    },
+    {
+      "name": "mobile",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "touch": true,
+      "screenshot": "mobile-readme.png",
+      "checks": [
+        {
+          "kind": "cover",
+          "status": "passed",
+          "label": "五个关键词，一份笔记清单。免费自动搜索小红书，100 次命中去重成 77 篇笔记。点击封面试用五词实测。",
+          "href": "https://zhangshixing0.github.io/xhs-radar/?sample=five-keywords",
+          "finalUrl": "https://zhangshixing0.github.io/xhs-radar/?sample=five-keywords",
+          "httpStatus": 200,
+          "detail": "Activated the README link and observed its destination.",
+          "expectedUrl": "https://zhangshixing0.github.io/xhs-radar/?sample=five-keywords",
+          "destinationMatches": true,
+          "assertions": [
+            {
+              "selector": "#posts-total",
+              "expected": "77",
+              "actual": "77",
+              "passed": true
+            },
+            {
+              "selector": "#hits-total",
+              "expected": "100",
+              "actual": "100",
+              "passed": true
+            }
+          ],
+          "screenshot": "mobile-destination.png"
+        }
+      ],
+      "status": "passed",
+      "readmeUrl": "https://github.com/ZhangShixing0/xhs-radar"
+    }
+  ],
+  "status": "passed"
+}

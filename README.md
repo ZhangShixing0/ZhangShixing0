@@ -25,6 +25,7 @@ For a smaller worked example, the [synthetic demo](https://zhangshixing0.github.
 
 ### Recent field notes
 
+- **Dec 4** · [The link opened. The sample was wrong.](https://github.com/ZhangShixing0/ZhangShixing0/blob/main/notes/the-link-opened.md) I tested whether a README cover opens the promised dataset on desktop and mobile.
 - **Nov 30** · [Can a description find a skill whose name I’ve forgotten?](https://github.com/ZhangShixing0/ZhangShixing0/blob/main/notes/skill-manager-benchmark.md#can-i-find-a-plugin-skill-without-knowing-its-name) Includes a runnable test and data on 23 other skill managers.
 - **Nov 24** · [Two prompts found the research skill. A third way of asking missed it.](https://github.com/ZhangShixing0/ZhangShixing0/blob/main/notes/skill-match.md)
 - **Nov 24** · [A spreadsheet and a case document disagree. Which value survives the handoff?](https://github.com/ZhangShixing0/ZhangShixing0/blob/main/notes/handoff.md)

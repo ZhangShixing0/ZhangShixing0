@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "mode": "route",
+  "source": "https://github.com/ZhangShixing0",
+  "expectedUrl": "https://github.com/ZhangShixing0/publish-github-project/blob/main/README.en.md",
+  "entry": {
+    "link": "GitHub Project Publisher"
+  },
+  "expectedText": [
+    {
+      "selector": "article.markdown-body h1",
+      "expected": "GitHub Project Publisher"
+    }
+  ],
+  "checkedAt": "2026-12-05T04:59:14.751Z",
+  "browser": {
+    "name": "Chromium",
+    "version": "158.0.4370.45",
+    "channel": "msedge"
+  },
+  "profiles": [
+    {
+      "name": "desktop",
+      "viewport": {
+        "width": 1440,
+        "height": 960
+      },
+      "touch": false,
+      "screenshot": "desktop-readme.png",
+      "checks": [
+        {
+          "kind": "link",
+          "status": "passed",
+          "label": "GitHub Project Publisher",
+          "href": "https://github.com/ZhangShixing0/publish-github-project/blob/main/README.en.md",
+          "finalUrl": "https://github.com/ZhangShixing0/publish-github-project/blob/main/README.en.md",
+          "httpStatus": 200,
+          "detail": "Activated the README link and observed its destination.",
+          "expectedUrl": "https://github.com/ZhangShixing0/publish-github-project/blob/main/README.en.md",
+          "destinationMatches": true,
+          "assertions": [
+            {
+              "selector": "article.markdown-body h1",
+              "expected": "GitHub Project Publisher",
+              "actual": "GitHub Project Publisher",
+              "passed": true
+            }
+          ],
+          "screenshot": "desktop-destination.png"
+        }
+      ],
+      "status": "passed",
+      "readmeUrl": "https://github.com/ZhangShixing0"
+    },
+    {
+      "name": "mobile",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "touch": true,
+      "screenshot": "mobile-readme.png",
+      "checks": [
+        {
+          "kind": "link",
+          "status": "passed",
+          "label": "GitHub Project Publisher",
+          "href": "https://github.com/ZhangShixing0/publish-github-project/blob/main/README.en.md",
+          "finalUrl": "https://github.com/ZhangShixing0/publish-github-project/blob/main/README.en.md",
+          "httpStatus": 200,
+          "detail": "Activated the README link and observed its destination.",
+          "expectedUrl": "https://github.com/ZhangShixing0/publish-github-project/blob/main/README.en.md",
+          "destinationMatches": true,
+          "assertions": [
+            {
+              "selector": "article.markdown-body h1",
+              "expected": "GitHub Project Publisher",
+              "actual": "GitHub Project Publisher",
+              "passed": true
+            }
+          ],
+          "screenshot": "mobile-destination.png"
+        }
+      ],
+      "status": "passed",
+      "readmeUrl": "https://github.com/ZhangShixing0"
+    }
+  ],
+  "status": "passed"
+}
